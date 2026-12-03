@@ -1,0 +1,251 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #0b1420;
+    color: #f1f5f9;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 18px 30px;
+    background: #101d2b;
+    border-bottom: 1px solid #293b4e;
+}
+
+header h2 {
+    margin: 0;
+    color: white;
+}
+
+header p {
+    margin: 5px 0;
+    font-size: 13px;
+}
+
+.logo {
+    background: linear-gradient(135deg, #059669, #0891b2);
+    padding: 15px;
+    border-radius: 15px;
+    font-size: 28px;
+}
+
+.status {
+    margin-left: auto;
+    color: #34d399;
+    background: #10352e;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.sidebar {
+    position: fixed;
+    top: 100px;
+    bottom: 0;
+    width: 240px;
+    overflow-y: auto;
+    padding: 20px;
+    background: #111f2e;
+    border-right: 1px solid #293b4e;
+}
+
+.sidebar h5 {
+    color: #64748b;
+    letter-spacing: 2px;
+    margin-top: 28px;
+    margin-bottom: 12px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 14px;
+    margin-bottom: 7px;
+    color: #cbd5e1;
+    text-decoration: none;
+    border-radius: 9px;
+    font-size: 14px;
+}
+
+.sidebar a:hover {
+    background: #24384c;
+}
+
+.sidebar .active {
+    background: linear-gradient(90deg, #047857, #0891b2);
+    color: white;
+}
+
+main {
+    margin-left: 240px;
+    padding: 30px;
+}
+
+h1 {
+    font-size: 28px;
+}
+
+p {
+    color: #94a3b8;
+    line-height: 1.6;
+}
+
+.subtitle {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.hero {
+    padding: 35px;
+    margin: 25px 0;
+    border-radius: 18px;
+    border: 1px solid #24524d;
+    background: linear-gradient(
+        120deg, #102c32, #142333, #242044
+    );
+}
+
+.hero h1 {
+    font-size: 38px;
+    line-height: 1.3;
+}
+
+.hero span {
+    color: #34d399;
+}
+
+.primary-button {
+    display: inline-block;
+    padding: 14px 22px;
+    margin-top: 10px;
+    background: linear-gradient(90deg, #059669, #0891b2);
+    color: white;
+    text-decoration: none;
+    border-radius: 9px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.stat {
+    background: #142333;
+    border: 1px solid #293b4e;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.stat h2 {
+    margin: 0;
+    font-size: 30px;
+    color: var(--accent);
+}
+
+.stat p {
+    font-size: 13px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.card {
+    background: #142333;
+    border: 1px solid #293b4e;
+    border-top: 3px solid var(--accent);
+    border-radius: 14px;
+    padding: 23px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+    box-shadow: 0 5px 25px #00000055;
+}
+
+.card h3 {
+    color: var(--accent);
+}
+
+.card small {
+    color: #94a3b8;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.card p {
+    font-size: 13px;
+}
+
+.symbol {
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.cyan   { --accent: #22d3ee; }
+.blue   { --accent: #60a5fa; }
+.purple { --accent: #c084fc; }
+.yellow { --accent: #fbbf24; }
+.orange { --accent: #fb923c; }
+.pink   { --accent: #f472b6; }
+.green  { --accent: #34d399; }
+.violet { --accent: #a78bfa; }
+
+button {
+    background: #059669;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+form {
+    background: #142333;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+a {
+    color: #22d3ee;
+}
+
+@media (max-width: 900px) {
+    .cards, .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-wrap: wrap;
+    }
+
+    .sidebar {
+        position: static;
+        width: 100%;
+    }
+
+    main {
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .cards, .stats {
+        grid-template-columns: 1fr;
+    }
+}

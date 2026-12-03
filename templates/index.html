@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Corn Leaf Intelligence</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🌽</div>
+
+    <div>
+        <h2>Corn Leaf Intelligence</h2>
+        <p>Deep Learning Laboratory & Analysis Dashboard</p>
+    </div>
+
+    <span class="status">● Bercak Daun Dataset</span>
+</header>
+
+<aside class="sidebar">
+
+    <h5>WORKSPACE</h5>
+    <a href="/" class="active">🏠 Home</a>
+
+    <h5>PERCEPTRON</h5>
+    <a href="/and">🔵 AND Gate</a>
+    <a href="/or">🟦 OR Gate</a>
+
+    <h5>MLP</h5>
+    <a href="/mlp">🟣 XOR Gate</a>
+
+    <h5>DATASET</h5>
+    <a href="/dataset">📁 Load Dataset</a>
+    <a href="/eda">📊 EDA Analysis</a>
+
+    <h5>MODELS</h5>
+    <a href="/ann">🧠 ANN Model</a>
+    <a href="/cnn">🌿 CNN Model</a>
+    <a href="/testing">🧪 Model Testing</a>
+
+</aside>
+
+<main>
+
+    <p class="subtitle">WORKSPACE / PROJECT OVERVIEW</p>
+
+    <h1>Welcome to your Deep Learning Lab</h1>
+
+    <p>Explore your corn leaf image dataset and neural networks.</p>
+
+    <section class="hero">
+
+        <p>INTELLIGENT AGRICULTURE</p>
+
+        <h1>From simple logic to<br>
+            <span>corn leaf analysis.</span>
+        </h1>
+
+        <p>
+            Explore Perceptron, MLP, ANN and CNN
+            using the Bercak Daun dataset.
+        </p>
+
+        <a href="/cnn" class="primary-button">
+            Explore CNN Model →
+        </a>
+
+    </section>
+
+    <section class="stats">
+
+        <div class="stat cyan">
+            <h2>1000</h2>
+            <p>Images in Original ZIP</p>
+        </div>
+
+        <div class="stat purple">
+            <h2>4</h2>
+            <p>Model Families</p>
+        </div>
+
+        <div class="stat orange">
+            <h2>1</h2>
+            <p>Disease Category</p>
+        </div>
+
+        <div class="stat green">
+            <h2>8</h2>
+            <p>Project Modules</p>
+        </div>
+
+    </section>
+
+    <h2>Project Modules</h2>
+
+    <section class="cards">
+
+        <a href="/and" class="card cyan">
+            <div class="symbol">🔵</div>
+            <small>PERCEPTRON</small>
+            <h3>AND Gate</h3>
+            <p>Single neuron logic gate.</p>
+        </a>
+
+        <a href="/or" class="card blue">
+            <div class="symbol">🔷</div>
+            <small>PERCEPTRON</small>
+            <h3>OR Gate</h3>
+            <p>Linear decision boundary.</p>
+        </a>
+
+        <a href="/mlp" class="card purple">
+            <div class="symbol">🧬</div>
+            <small>MULTI-LAYER PERCEPTRON</small>
+            <h3>XOR Gate</h3>
+            <p>Learn nonlinear patterns.</p>
+        </a>
+
+        <a href="/dataset" class="card yellow">
+            <div class="symbol">📁</div>
+            <small>DATASET</small>
+            <h3>Load Dataset</h3>
+            <p>Explore corn leaf images.</p>
+        </a>
+
+        <a href="/eda" class="card orange">
+            <div class="symbol">📊</div>
+            <small>DATA ANALYSIS</small>
+            <h3>EDA Analysis</h3>
+            <p>Dataset statistics and graphs.</p>
+        </a>
+
+        <a href="/ann" class="card pink">
+            <div class="symbol">🧠</div>
+            <small>NEURAL NETWORK</small>
+            <h3>ANN Model</h3>
+            <p>Artificial neural network.</p>
+        </a>
+
+        <a href="/cnn" class="card green">
+            <div class="symbol">🌿</div>
+            <small>DEEP LEARNING</small>
+            <h3>CNN Model</h3>
+            <p>Corn leaf image reconstruction.</p>
+        </a>
+
+        <a href="/testing" class="card violet">
+            <div class="symbol">🧪</div>
+            <small>EVALUATION</small>
+            <h3>Model Testing</h3>
+            <p>Evaluate trained models.</p>
+        </a>
+
+    </section>
+
+</main>
+
+</body>
+</html>
